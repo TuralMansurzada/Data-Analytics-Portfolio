@@ -37,7 +37,10 @@ Provide business insights through interactive Power BI dashboards.
 
 ## 📸 Dashboard Preview
 
-Dashboard screenshot will be added here.
+
+<img width="1434" height="801" alt="Screenshot 2026-07-23 102641" src="https://github.com/user-attachments/assets/c8149ad1-4b96-4307-9d3b-75cdc036402e" />
+
+
 
 ---
 
