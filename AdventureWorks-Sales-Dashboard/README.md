@@ -1,4 +1,3 @@
-<img width="1415" height="806" alt="Screenshot 2026-07-23 102655" src="https://github.com/user-attachments/assets/994f1a5e-009e-4953-91b8-a45a6f981bee" /># 📊 AdventureWorks Sales Dashboard
 
 ## 📌 Project Overview
 
